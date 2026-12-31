@@ -127,6 +127,18 @@ export const SHOWS: Show[] = [
 ];
 
 /**
+ * Press: reviews, interviews and features, shown in this order in a small
+ * section below the shows. The section hides when the list is empty.
+ */
+export const PRESS: PressItem[] = [
+  {
+    outlet: 'The Sounds Won’t Stop',
+    title: 'ALLOW ALL album review and interview',
+    url: 'https://www.thesoundswontstop.com/alan-onymous',
+  },
+];
+
+/**
  * Spotify embedded player URL. In Spotify: Share → Embed → copy, then keep only
  * the `src="…"` value. Leave empty to hide the player.
  */
@@ -209,4 +221,10 @@ export type Show = {
   city: string;
   lineup?: string;
   ticketUrl?: string;
+};
+
+export type PressItem = {
+  outlet: string;
+  title: string;
+  url: string;
 };

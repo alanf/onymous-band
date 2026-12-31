@@ -5,6 +5,7 @@
   import EmbeddedVideo from '$lib/components/embedded-video.svelte';
   import EmbeddedAudio from '$lib/components/embedded-audio.svelte';
   import Shows from '$lib/components/shows.svelte';
+  import Press from '$lib/components/press.svelte';
   import Booking from '$lib/components/booking.svelte';
   import MailingList from '$lib/components/mailing-list.svelte';
   import Footer from '$lib/components/footer.svelte';
@@ -93,6 +94,7 @@
     {/each}
   </section>
   <Shows />
+  <Press />
   <MailingList
     state={form && 'subscribe' in form ? form.subscribe : undefined}
   />
